@@ -1,1 +1,1 @@
-Many restaurant have good food but they're not very popular so our Wongnork web application provides the ability to spread information about these restaurant and also to be able to review these restaurants to let others know their experiences.
+Many restaurant have good food but they're not very popular so our Wongnork web application provides the ability to spread information about these restaurant by reviewing these restaurants to let others know of their experiences and also to be able to find recommended restaurants for users who want to find good restaurant.
