@@ -2,4 +2,4 @@
 
 ## Feature
 
-# Acceptance Criteria
+## Acceptance Criteria
