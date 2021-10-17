@@ -1,8 +1,11 @@
 ## Goal
 
 • Login page html and css done. (Interface)
+
 • Register page html and css done. (Interface)
+
 • User profile page done
+
 • Home page done
 
 ## Feature
@@ -12,4 +15,5 @@
 ## Acceptance Criteria
 
 • All features work correctly
+
 • All unit test pass
