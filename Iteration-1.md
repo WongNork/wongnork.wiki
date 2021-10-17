@@ -1,12 +1,6 @@
 ## Goal
 
-• Login page html and css done. (Interface)
-
-• Register page html and css done. (Interface)
-
-• User profile page done
-
-• Home page done
+Web app can display home, user profile, login and registration page. User model are completed. 
 
 ## Feature
 
