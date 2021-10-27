@@ -21,3 +21,5 @@ Wongnork is a web application that will help you to find recommended restaurants
 
 [[Iteration 1]] and [Task board](https://github.com/WongNork/wongnork/projects/1)
 
+[[Iteration 2]]
+
