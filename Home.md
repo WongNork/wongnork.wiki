@@ -15,9 +15,10 @@ Wongnork is a web application that will help you to find recommended restaurants
 
 • [Project Proposal](https://docs.google.com/document/d/1cibKReE7fufIIWBa5UsEatZo1PgeTS3rAfY2V7jv_cw/edit#heading=h.vn7vb3jwnex)
 
+• [[Code Review Procedure]]
+
 • [[Code Checklist]]
 
-• [[Code Review Procedure]]
 
 
 
