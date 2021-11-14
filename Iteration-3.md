@@ -13,4 +13,6 @@ The web app can display recommended restaurants.
 
 ## Retrospective
 
-TBA
+• Some commits could have better messages.
+
+• Retrospective is not updated week by week so after this week we will update it weekly now.
