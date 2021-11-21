@@ -13,6 +13,6 @@ The web app features functionally.
 
 ## Retrospective
 
-• TBA
+• Some commits could have better messages.
 
 
