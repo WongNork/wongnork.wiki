@@ -17,6 +17,4 @@ The web app can let sign in with social-auth, the web app can navigate properly 
 
 ## Retrospective
 
-• TBA
-
-
+• Some commits could have better messages.
